@@ -1,6 +1,6 @@
 {
-  "fetched_utc": "2026-12-24T05:59:39.778966+00:00",
-  "fetched_wib": "2026-12-24T12:59:39.778966+07:00",
+  "fetched_utc": "2026-12-24T13:49:09.664630+00:00",
+  "fetched_wib": "2026-12-24T20:49:09.664630+07:00",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -8,19 +8,19 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-23T21:00:00+00:00",
       "quote_time_wib": "2026-12-24T04:00:00+07:00",
-      "captured_utc": "2026-12-24T05:59:39.435792+00:00",
-      "captured_wib": "2026-12-24T12:59:39.435792+07:00",
+      "captured_utc": "2026-12-24T13:49:09.392123+00:00",
+      "captured_wib": "2026-12-24T20:49:09.392123+07:00",
       "previous_close": 134.93,
-      "session": "Closed",
+      "session": "Pre-market",
       "exchange": "NasdaqGS",
       "provider_delay_minutes": null,
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1m&includePrePost=true",
       "latest_minute_bar": {
         "price": 139.545,
-        "time_utc": "2026-12-24T00:59:58+00:00",
+        "time_utc": "2026-12-24T00:59:00+00:00",
         "observation_type": "minute bar",
-        "time_wib": "2026-12-24T07:59:58+07:00",
-        "age_minutes_at_capture": 299.69059653282164,
+        "time_wib": "2026-12-24T07:59:00+07:00",
+        "age_minutes_at_capture": 770.1565353830655,
         "after_regular_session": false
       },
       "intraday": [
@@ -1305,7 +1305,7 @@
           "price": 139.72
         },
         {
-          "time": "2026-12-24T00:59:58+00:00",
+          "time": "2026-12-24T00:59:00+00:00",
           "price": 139.545
         }
       ]
@@ -1316,19 +1316,19 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-23T21:00:02+00:00",
       "quote_time_wib": "2026-12-24T04:00:02+07:00",
-      "captured_utc": "2026-12-24T05:59:39.436641+00:00",
-      "captured_wib": "2026-12-24T12:59:39.436641+07:00",
+      "captured_utc": "2026-12-24T13:49:09.392952+00:00",
+      "captured_wib": "2026-12-24T20:49:09.392952+07:00",
       "previous_close": 347.09,
-      "session": "Closed",
+      "session": "Pre-market",
       "exchange": "NYSE",
       "provider_delay_minutes": null,
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?range=1d&interval=1m&includePrePost=true",
       "latest_minute_bar": {
         "price": 348.08,
-        "time_utc": "2026-12-24T00:59:56+00:00",
+        "time_utc": "2026-12-24T00:59:00+00:00",
         "observation_type": "minute bar",
-        "time_wib": "2026-12-24T07:59:56+07:00",
-        "age_minutes_at_capture": 299.7239440202713,
+        "time_wib": "2026-12-24T07:59:00+07:00",
+        "age_minutes_at_capture": 770.1565491994222,
         "after_regular_session": false
       },
       "intraday": [
@@ -3037,7 +3037,7 @@
           "price": 348.5331
         },
         {
-          "time": "2026-12-24T00:59:56+00:00",
+          "time": "2026-12-24T00:59:00+00:00",
           "price": 348.08
         }
       ]
@@ -3048,19 +3048,19 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-23T21:00:01+00:00",
       "quote_time_wib": "2026-12-24T04:00:01+07:00",
-      "captured_utc": "2026-12-24T05:59:39.437153+00:00",
-      "captured_wib": "2026-12-24T12:59:39.437153+07:00",
+      "captured_utc": "2026-12-24T13:49:09.393498+00:00",
+      "captured_wib": "2026-12-24T20:49:09.393498+07:00",
       "previous_close": 773.915,
-      "session": "Closed",
+      "session": "Pre-market",
       "exchange": "NasdaqGS",
       "provider_delay_minutes": null,
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=1d&interval=1m&includePrePost=true",
       "latest_minute_bar": {
         "price": 763.525,
-        "time_utc": "2026-12-24T00:59:59+00:00",
+        "time_utc": "2026-12-24T00:59:00+00:00",
         "observation_type": "minute bar",
-        "time_wib": "2026-12-24T07:59:59+07:00",
-        "age_minutes_at_capture": 299.6739525477091,
+        "time_wib": "2026-12-24T07:59:00+07:00",
+        "age_minutes_at_capture": 770.1565583070119,
         "after_regular_session": false
       },
       "intraday": [
@@ -4345,7 +4345,7 @@
           "price": 763.701
         },
         {
-          "time": "2026-12-24T00:59:59+00:00",
+          "time": "2026-12-24T00:59:00+00:00",
           "price": 763.525
         }
       ]
@@ -4356,19 +4356,19 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-23T21:00:00+00:00",
       "quote_time_wib": "2026-12-24T04:00:00+07:00",
-      "captured_utc": "2026-12-24T05:59:39.437663+00:00",
-      "captured_wib": "2026-12-24T12:59:39.437663+07:00",
+      "captured_utc": "2026-12-24T13:49:09.394181+00:00",
+      "captured_wib": "2026-12-24T20:49:09.394181+07:00",
       "previous_close": 728.7,
-      "session": "Closed",
+      "session": "Pre-market",
       "exchange": "NYSEArca",
       "provider_delay_minutes": null,
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1d&interval=1m&includePrePost=true",
       "latest_minute_bar": {
         "price": 734.47,
-        "time_utc": "2026-12-24T00:59:55+00:00",
+        "time_utc": "2026-12-24T00:59:00+00:00",
         "observation_type": "minute bar",
-        "time_wib": "2026-12-24T07:59:55+07:00",
-        "age_minutes_at_capture": 299.74062772194543,
+        "time_wib": "2026-12-24T07:59:00+07:00",
+        "age_minutes_at_capture": 770.1565696795782,
         "after_regular_session": false
       },
       "intraday": [
@@ -6127,10 +6127,6 @@
         {
           "time": "2026-12-24T00:59:00+00:00",
           "price": 734.47
-        },
-        {
-          "time": "2026-12-24T00:59:55+00:00",
-          "price": 734.47
         }
       ]
     },
@@ -6140,10 +6136,10 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-23T21:31:24+00:00",
       "quote_time_wib": "2026-12-24T04:31:24+07:00",
-      "captured_utc": "2026-12-24T05:59:39.438530+00:00",
-      "captured_wib": "2026-12-24T12:59:39.438530+07:00",
+      "captured_utc": "2026-12-24T13:49:09.394984+00:00",
+      "captured_wib": "2026-12-24T20:49:09.394984+07:00",
       "previous_close": 7349.16,
-      "session": "Closed",
+      "session": "Pre-market",
       "exchange": "SNP",
       "provider_delay_minutes": null,
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1d&interval=1m&includePrePost=true",
@@ -6152,7 +6148,7 @@
         "time_utc": "2026-12-23T21:31:24+00:00",
         "observation_type": "minute bar",
         "time_wib": "2026-12-24T04:31:24+07:00",
-        "age_minutes_at_capture": 508.25730882883073,
+        "age_minutes_at_capture": 977.7565830747286,
         "after_regular_session": false
       },
       "intraday": [
@@ -7728,10 +7724,10 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-23T22:15:59+00:00",
       "quote_time_wib": "2026-12-24T05:15:59+07:00",
-      "captured_utc": "2026-12-24T05:59:39.441794+00:00",
-      "captured_wib": "2026-12-24T12:59:39.441794+07:00",
+      "captured_utc": "2026-12-24T13:49:09.400560+00:00",
+      "captured_wib": "2026-12-24T20:49:09.400560+07:00",
       "previous_close": 24745.98,
-      "session": "Closed",
+      "session": "Pre-market",
       "exchange": "Nasdaq GIDS",
       "provider_delay_minutes": null,
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1d&interval=1m&includePrePost=true",
@@ -7740,7 +7736,7 @@
         "time_utc": "2026-12-23T22:15:59+00:00",
         "observation_type": "minute bar",
         "time_wib": "2026-12-24T05:15:59+07:00",
-        "age_minutes_at_capture": 463.67402990659076,
+        "age_minutes_at_capture": 933.1733426690101,
         "after_regular_session": false
       },
       "intraday": [
@@ -9316,8 +9312,8 @@
       "currency": "IDR",
       "quote_time_utc": "2026-12-23T09:00:04+00:00",
       "quote_time_wib": "2026-12-23T16:00:04+07:00",
-      "captured_utc": "2026-12-24T05:59:39.615454+00:00",
-      "captured_wib": "2026-12-24T12:59:39.615454+07:00",
+      "captured_utc": "2026-12-24T13:49:09.519862+00:00",
+      "captured_wib": "2026-12-24T20:49:09.519862+07:00",
       "previous_close": 5191.83,
       "session": "Closed",
       "exchange": "Jakarta",
@@ -9328,7 +9324,7 @@
         "time_utc": "2026-12-23T09:00:04+00:00",
         "observation_type": "minute bar",
         "time_wib": "2026-12-23T16:00:04+07:00",
-        "age_minutes_at_capture": 1259.5935908993085,
+        "age_minutes_at_capture": 1729.0919977068902,
         "after_regular_session": false
       },
       "intraday": [
@@ -10622,10 +10618,10 @@
       "symbol": "IDR=X",
       "price": 18425.0,
       "currency": "IDR",
-      "quote_time_utc": "2026-12-24T05:42:45+00:00",
-      "quote_time_wib": "2026-12-24T12:42:45+07:00",
-      "captured_utc": "2026-12-24T05:59:39.620286+00:00",
-      "captured_wib": "2026-12-24T12:59:39.620286+07:00",
+      "quote_time_utc": "2026-12-24T09:24:48+00:00",
+      "quote_time_wib": "2026-12-24T16:24:48+07:00",
+      "captured_utc": "2026-12-24T13:49:09.521972+00:00",
+      "captured_wib": "2026-12-24T20:49:09.521972+07:00",
       "previous_close": 18442.0,
       "session": "FX feed",
       "exchange": "CCY",
@@ -10633,10 +10629,10 @@
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IDR%3DX?range=1d&interval=1m&includePrePost=true",
       "latest_minute_bar": {
         "price": 18425.0,
-        "time_utc": "2026-12-24T05:42:45+00:00",
+        "time_utc": "2026-12-24T09:24:48+00:00",
         "observation_type": "minute bar",
-        "time_wib": "2026-12-24T12:42:45+07:00",
-        "age_minutes_at_capture": 16.91033810377121,
+        "time_wib": "2026-12-24T16:24:48+07:00",
+        "age_minutes_at_capture": 264.35869952837623,
         "after_regular_session": false
       },
       "intraday": [
@@ -10669,7 +10665,31 @@
           "price": 18425.0
         },
         {
-          "time": "2026-12-24T05:42:45+00:00",
+          "time": "2026-12-24T06:07:00+00:00",
+          "price": 18425.0
+        },
+        {
+          "time": "2026-12-24T06:30:00+00:00",
+          "price": 18425.0
+        },
+        {
+          "time": "2026-12-24T06:31:00+00:00",
+          "price": 18425.0
+        },
+        {
+          "time": "2026-12-24T08:27:00+00:00",
+          "price": 18425.0
+        },
+        {
+          "time": "2026-12-24T08:57:00+00:00",
+          "price": 18425.0
+        },
+        {
+          "time": "2026-12-24T09:24:00+00:00",
+          "price": 18425.0
+        },
+        {
+          "time": "2026-12-24T09:24:48+00:00",
           "price": 18425.0
         }
       ]
