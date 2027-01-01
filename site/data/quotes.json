@@ -1,6 +1,6 @@
 {
-  "fetched_utc": "2027-01-01T16:39:57.015255+00:00",
-  "fetched_wib": "2027-01-01T23:39:57.015255+07:00",
+  "fetched_utc": "2027-01-01T23:34:17.386677+00:00",
+  "fetched_wib": "2027-01-02T06:34:17.386677+07:00",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -8,8 +8,8 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-31T21:00:00+00:00",
       "quote_time_wib": "2027-01-01T04:00:00+07:00",
-      "captured_utc": "2027-01-01T16:39:56.548775+00:00",
-      "captured_wib": "2027-01-01T23:39:56.548775+07:00",
+      "captured_utc": "2027-01-01T23:34:17.229717+00:00",
+      "captured_wib": "2027-01-02T06:34:17.229717+07:00",
       "previous_close": 136.67,
       "session": "Closed",
       "exchange": "NasdaqGS",
@@ -20,7 +20,7 @@
         "time_utc": "2027-01-01T00:59:58+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T07:59:58+07:00",
-        "age_minutes_at_capture": 939.9758129199346,
+        "age_minutes_at_capture": 1354.3204952836036,
         "after_regular_session": true
       },
       "intraday": [
@@ -1308,8 +1308,8 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-31T21:00:02+00:00",
       "quote_time_wib": "2027-01-01T04:00:02+07:00",
-      "captured_utc": "2027-01-01T16:39:56.549240+00:00",
-      "captured_wib": "2027-01-01T23:39:56.549240+07:00",
+      "captured_utc": "2027-01-01T23:34:17.230715+00:00",
+      "captured_wib": "2027-01-02T06:34:17.230715+07:00",
       "previous_close": 341.38,
       "session": "Closed",
       "exchange": "NYSE",
@@ -1320,7 +1320,7 @@
         "time_utc": "2027-01-01T00:59:55+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T07:59:55+07:00",
-        "age_minutes_at_capture": 940.0258206645648,
+        "age_minutes_at_capture": 1354.3705119093258,
         "after_regular_session": true
       },
       "intraday": [
@@ -2780,8 +2780,8 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-31T21:00:01+00:00",
       "quote_time_wib": "2027-01-01T04:00:01+07:00",
-      "captured_utc": "2027-01-01T16:39:56.549574+00:00",
-      "captured_wib": "2027-01-01T23:39:56.549574+07:00",
+      "captured_utc": "2027-01-01T23:34:17.231254+00:00",
+      "captured_wib": "2027-01-02T06:34:17.231254+07:00",
       "previous_close": 698.22,
       "session": "Closed",
       "exchange": "NasdaqGS",
@@ -2792,7 +2792,7 @@
         "time_utc": "2027-01-01T00:59:58+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T07:59:58+07:00",
-        "age_minutes_at_capture": 939.9758262395859,
+        "age_minutes_at_capture": 1354.32052090168,
         "after_regular_session": true
       },
       "intraday": [
@@ -4084,8 +4084,8 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-31T21:00:00+00:00",
       "quote_time_wib": "2027-01-01T04:00:00+07:00",
-      "captured_utc": "2027-01-01T16:39:56.549880+00:00",
-      "captured_wib": "2027-01-01T23:39:56.549880+07:00",
+      "captured_utc": "2027-01-01T23:34:17.231889+00:00",
+      "captured_wib": "2027-01-02T06:34:17.231889+07:00",
       "previous_close": 729.61,
       "session": "Closed",
       "exchange": "NYSEArca",
@@ -4096,7 +4096,7 @@
         "time_utc": "2027-01-01T00:59:58+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T07:59:58+07:00",
-        "age_minutes_at_capture": 939.9758313298225,
+        "age_minutes_at_capture": 1354.320531487465,
         "after_regular_session": true
       },
       "intraday": [
@@ -5804,8 +5804,8 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-31T21:30:26+00:00",
       "quote_time_wib": "2027-01-01T04:30:26+07:00",
-      "captured_utc": "2027-01-01T16:39:56.550491+00:00",
-      "captured_wib": "2027-01-01T23:39:56.550491+07:00",
+      "captured_utc": "2027-01-01T23:34:17.232723+00:00",
+      "captured_wib": "2027-01-02T06:34:17.232723+07:00",
       "previous_close": 7331.44,
       "session": "Closed",
       "exchange": "SNP",
@@ -5816,7 +5816,7 @@
         "time_utc": "2026-12-31T21:30:26+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T04:30:26+07:00",
-        "age_minutes_at_capture": 1149.5091748436291,
+        "age_minutes_at_capture": 1563.8538787086804,
         "after_regular_session": true
       },
       "intraday": [
@@ -7392,8 +7392,8 @@
       "currency": "USD",
       "quote_time_utc": "2026-12-31T22:15:59+00:00",
       "quote_time_wib": "2027-01-01T05:15:59+07:00",
-      "captured_utc": "2027-01-01T16:39:56.552696+00:00",
-      "captured_wib": "2027-01-01T23:39:56.552696+07:00",
+      "captured_utc": "2027-01-01T23:34:17.235116+00:00",
+      "captured_wib": "2027-01-02T06:34:17.235116+07:00",
       "previous_close": 24729.818,
       "session": "Closed",
       "exchange": "Nasdaq GIDS",
@@ -7404,7 +7404,7 @@
         "time_utc": "2026-12-31T22:15:59+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T05:15:59+07:00",
-        "age_minutes_at_capture": 1103.9592116038004,
+        "age_minutes_at_capture": 1518.3039186080298,
         "after_regular_session": true
       },
       "intraday": [
@@ -8980,8 +8980,8 @@
       "currency": "IDR",
       "quote_time_utc": "2026-12-30T09:00:03+00:00",
       "quote_time_wib": "2026-12-30T16:00:03+07:00",
-      "captured_utc": "2027-01-01T16:39:56.767659+00:00",
-      "captured_wib": "2027-01-01T23:39:56.767659+07:00",
+      "captured_utc": "2027-01-01T23:34:17.311610+00:00",
+      "captured_wib": "2027-01-02T06:34:17.311610+07:00",
       "previous_close": 5120.603,
       "session": "Closed",
       "exchange": "Jakarta",
@@ -8992,7 +8992,7 @@
         "time_utc": "2026-12-30T09:00:03+00:00",
         "observation_type": "minute bar",
         "time_wib": "2026-12-30T16:00:03+07:00",
-        "age_minutes_at_capture": 3339.896127657096,
+        "age_minutes_at_capture": 3754.2385268290836,
         "after_regular_session": false
       },
       "intraday": [
@@ -10288,8 +10288,8 @@
       "currency": "IDR",
       "quote_time_utc": "2027-01-01T10:30:20+00:00",
       "quote_time_wib": "2027-01-01T17:30:20+07:00",
-      "captured_utc": "2027-01-01T16:39:56.769365+00:00",
-      "captured_wib": "2027-01-01T23:39:56.769365+07:00",
+      "captured_utc": "2027-01-01T23:34:17.317951+00:00",
+      "captured_wib": "2027-01-02T06:34:17.317951+07:00",
       "previous_close": 18491.0,
       "session": "FX feed",
       "exchange": "CCY",
@@ -10300,7 +10300,7 @@
         "time_utc": "2027-01-01T10:30:20+00:00",
         "observation_type": "minute bar",
         "time_wib": "2027-01-01T17:30:20+07:00",
-        "age_minutes_at_capture": 369.6128227432569,
+        "age_minutes_at_capture": 783.9552991906802,
         "after_regular_session": false
       },
       "intraday": [
